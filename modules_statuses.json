@@ -1,0 +1,18 @@
+{
+    "User": true,
+    "Category": true,
+    "Brand": true,
+    "Color": true,
+    "Size": true,
+    "Product": true,
+    "Setting": true,
+    "Order": true,
+    "Notification": true,
+    "Delivery": true,
+    "Balance": true,
+    "HelpAndPolicy": true,
+    "PromoCode": true,
+    "Banner": true,
+    "Payment": true,
+    "RoleAndPermissions": true
+}
